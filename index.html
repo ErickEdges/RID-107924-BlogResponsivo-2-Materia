@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">    
+    <link rel="stylesheet" href="style.css">
+    <title>The Dev News</title>
+   
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>The Dev News</h1>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="main-content">
+            <main>
+                <section class="hero-section">
+                    <img src="./imagens/header.png" alt="Header image">
+                    <div class="hero-text-overlay">
+                        <span class="hero-category">opinião</span>
+                        <h2 class="hero-title-text">Como é ser um desenvolvedor</h2>
+                        <p class="hero-author-text">By Fabio Tetsuo</p>
+                    </div>
+                </section>
+
+                <section>
+                    <div class="section-header posts-section-header">
+                        <span>Posts mais recentes</span>
+                        <a href="#">Ver mais</a>
+                    </div>
+                    
+                    <div class="posts-grid">
+                        <article class="post-card">
+                            <div class="post-image">
+                                <img src="./imagens/artigo1.svg" alt="">
+                            </div>
+                            <div class="post-content">
+                                <div class="post-category">DESENVOLVIMENTO</div>
+                                <h3 class="post-title">Desenvolvimento mobile</h3>
+                                <div class="post-meta">By Fabio Tetsuo</div>
+                                <p class="post-excerpt">Lorem ipsum dolor sit amet consectetur. In vitae urna commodo arcu congue imperdiet rhoncus. Interdum tempor mauris convallis...</p>
+                                <div class="post-meta">22 Agosto 2022</div>
+                            </div>
+                        </article>
+
+                        <article class="post-card">
+                            <div class="post-image">
+                               <img src="./imagens/artigo2.svg" alt="">
+                            </div>
+                            <div class="post-content">
+                                <div class="post-category">PRODUTIVIDADE</div>
+                                <h3 class="post-title">Balancear vida profissional e pessoal</h3>
+                                <div class="post-meta">By Pedro Salvatori</div>
+                                <p class="post-excerpt">Lorem ipsum dolor sit amet consectetur. Et consectetur ut consectetur sed nisi tempor...</p>
+                                <div class="post-meta">22 Agosto 2022</div>
+                            </div>
+                        </article>
+
+                        <article class="post-card">
+                            <div class="post-image">
+                                <img src="./imagens/artigo3.svg" alt="">
+                            </div>
+                            <div class="post-content">
+                                <div class="post-category">DESENVOLVIMENTO</div>
+                                <h3 class="post-title">Configurando VSCode</h3>
+                                <div class="post-meta">By Fabio Tetsuo</div>
+                                <p class="post-excerpt">Lorem ipsum dolor sit amet consectetur. Elit consectetur ut consectetur sed nisi tempor...</p>
+                                <div class="post-meta">22 Agosto 2022</div>
+                            </div>
+                        </article>
+
+                        <article class="post-card">
+                            <div class="post-image">
+                                <img src="./imagens/artigo4.svg" alt="">
+                            </div>
+                            <div class="post-content">
+                                <div class="post-category">PRODUTIVIDADE</div>
+                                <h3 class="post-title">2 monitores ou 1 ultrawide?</h3>
+                                <div class="post-meta">By Paloma da Silva</div>
+                                <p class="post-excerpt">Lorem ipsum dolor sit amet consectetur. Arcu molestie posuere enim pretium venenatis...</p>
+                                <div class="post-meta">22 Agosto 2022</div>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </main>
+
+            <aside class="sidebar">
+                <section class="sidebar-section">
+                    <div class="section-header">
+                        <span>Posts populares</span>
+                    </div>
+                    <div>
+                        <article class="popular-post">
+                            <div class="popular-post-image">
+                                <img src="./imagens/post1.svg" alt="">
+                            </div>
+                            <div class="popular-post-content">
+                                <h4>Desenvolvimento atual</h4>
+                                <div class="popular-post-date">22 Agosto 2022</div>
+                            </div>
+                        </article>
+                        <article class="popular-post">
+                            <div class="popular-post-image">
+                               <img src="./imagens/post2.svg" alt="">
+                            </div>
+                            <div class="popular-post-content">
+                                <h4>GitLab vs GitHub</h4>
+                                <div class="popular-post-date">22 Agosto 2022</div>
+                            </div>
+                        </article>
+                        <article class="popular-post">
+                            <div class="popular-post-image">
+                                <img src="./imagens/post3.svg" alt="">
+                            </div>
+                            <div class="popular-post-content">
+                                <h4>Café atrapalha?</h4>
+                                <div class="popular-post-date">22 Agosto 2022</div>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="sidebar-section">
+                    <div class="section-header">
+                        <span>Categorias</span>
+                    </div>
+                    <div class="categories-list">
+                        <div class="category-item">
+                            <span>saúde</span>
+                            <span class="category-count">(1)</span>
+                        </div>
+                        <div class="category-item">
+                            <span>desenvolvimento</span>
+                            <span class="category-count">(2)</span>
+                        </div>
+                        <div class="category-item">
+                            <span>produtividade</span>
+                            <span class="category-count">(1)</span>
+                        </div>
+                        <div class="category-item">
+                            <span>opinião</span>
+                            <span class="category-count">(1)</span>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Copyright The Dev News</p>
+        </div>
+    </footer>
+</body>
+</html>
